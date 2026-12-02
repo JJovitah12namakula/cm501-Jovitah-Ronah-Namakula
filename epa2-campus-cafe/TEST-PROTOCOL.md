@@ -37,8 +37,8 @@ Before = the unchanged starter kit (first commit). After = the final commit.
 
 | Tool | Before | After |
 |------|--------|-------|
-| W3C Nu HTML Checker (vnu 24.x, run locally) | menu: 14 errors; contact: 2 errors | menu: 0 errors; contact: 0 errors (CSS also 0) |
-| axe-core (4.x via Playwright; WCAG 2.0/2.1/2.2 A+AA and best-practice rules) | menu: 7 rules failed (46 elements); contact: 7 rules failed (21 elements) | 0 violations on both pages |
+| W3C Nu HTML Checker (vnu 26.11.28, run locally) | menu: 14 errors; contact: 2 errors | menu: 0 errors; contact: 0 errors (CSS also 0) |
+| axe-core 4.14.1 (via Playwright; WCAG 2.0/2.1/2.2 A+AA and best-practice rules) | menu: 7 rules failed (46 elements); contact: 7 rules failed (21 elements) | 0 violations on both pages |
 | Lighthouse accessibility score | **[TO DO]** | **[TO DO]** |
 | WAVE | **[TO DO]** | **[TO DO]** |
 

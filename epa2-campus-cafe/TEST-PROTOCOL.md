@@ -60,4 +60,4 @@ Automated tools check whether an attribute exists, not whether it is a good one.
 
 ## AI use
 
-**[TO DO: confirm and reword in your own words.]** I used Claude (an AI assistant) to draft the repaired HTML, CSS and `form.js` and to run the automated checks, and I then read through every change so that I can explain it.
+**[TO DO: confirm and reword in your own words.]** I used an AI tool to draft the repaired HTML, CSS and `form.js` and to run the automated checks, and I then read through every change so that I can explain it.

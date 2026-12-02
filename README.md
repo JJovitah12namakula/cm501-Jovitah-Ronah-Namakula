@@ -6,9 +6,9 @@ Live site (GitHub Pages, once enabled under Settings → Pages → branch `main`
 
 | Folder | What | Notes |
 |---|---|---|
-| [`epa1-delivery-report/`](epa1-delivery-report/) | EPA 1: delivery report | – |
-| [`epa1-profile-site/`](epa1-profile-site/) | EPA 1 Part B: my profile page | – |
-| [`epa2-campus-cafe/`](epa2-campus-cafe/) | EPA 2: Repair the Campus Café (`menu.html`, `contact.html`, `TEST-PROTOCOL.md`) | – |
+| [`epa1-delivery-report/`](epa1-delivery-report/) | EPA 1: delivery report | In progress |
+| [`epa1-profile-site/`](epa1-profile-site/) | EPA 1 Part B: my profile page | In progress |
+| [`epa2-campus-cafe/`](epa2-campus-cafe/) | EPA 2: Repair the Campus Café (`menu.html`, `contact.html`, `TEST-PROTOCOL.md`) | In progress |
 | [`project/`](project/) | My semester project: MUDT Student Ambassadors. Built up from the HTML baseline (Lab G) through EPA 3 to EPA 6 | EPA 3 draft: `styleguide.html` and `index.html` |
 | [`labs/`](labs/) | Lab exercises and practical work | – |
 

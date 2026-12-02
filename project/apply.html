@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Become a student ambassador | MUDT Student Ambassadors</title>
+  <meta name="description" content="Apply to become a MUDT student ambassador: study information, languages, interests and motivation.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">MUDT <span>Ambassadors</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li><a class="nav-link" href="ambassadors.html">Ambassadors</a></li>
+          <li><a class="nav-link" href="apply.html" aria-current="page">Become an ambassador</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container section">
+      <h1>Become a MUDT student ambassador</h1>
+      <p class="prose">Tell us about your studies and why you want to help. An administrator reviews every application. You can track the status after you submit. Fields marked <span class="required-mark" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+      <form class="form card" action="#" method="post">
+        <h2>Your application</h2>
+
+        <div class="field">
+          <label for="full-name">Full name <span class="required-mark" aria-hidden="true">*</span></label>
+          <input id="full-name" name="full-name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">University email address <span class="required-mark" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hint">
+          <p id="email-hint" class="hint">Use your MUDT email. We use it to verify that you study here.</p>
+        </div>
+
+        <div class="field">
+          <label for="programme">Study programme <span class="required-mark" aria-hidden="true">*</span></label>
+          <select id="programme" name="programme" required>
+            <option value="">Choose your programme</option>
+            <option value="meng-dsai">M.Eng. Data Science and Artificial Intelligence</option>
+            <option value="beng-dsai">B.Eng. Data Science and Artificial Intelligence</option>
+            <option value="beng-cyber">B.Eng. Cyber Security</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="semester">Current semester <span class="required-mark" aria-hidden="true">*</span></label>
+          <input id="semester" name="semester" type="number" min="1" max="12" inputmode="numeric" required>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>Languages you speak <span class="required-mark" aria-hidden="true">*</span></legend>
+          <ul class="check-list">
+            <li><label class="check"><input type="checkbox" name="languages" value="english"> English</label></li>
+            <li><label class="check"><input type="checkbox" name="languages" value="german"> German</label></li>
+            <li><label class="check"><input type="checkbox" name="languages" value="arabic"> Arabic</label></li>
+            <li><label class="check"><input type="checkbox" name="languages" value="hindi"> Hindi</label></li>
+            <li><label class="check"><input type="checkbox" name="languages" value="other"> Other</label></li>
+          </ul>
+        </fieldset>
+
+        <div class="field">
+          <label for="interests">Your interests</label>
+          <textarea id="interests" name="interests" rows="3" aria-describedby="interests-hint"></textarea>
+          <p id="interests-hint" class="hint">For example sports, music, start-ups, volunteering.</p>
+        </div>
+
+        <div class="field">
+          <label for="motivation">Why do you want to become an ambassador? <span class="required-mark" aria-hidden="true">*</span></label>
+          <textarea id="motivation" name="motivation" rows="5" required></textarea>
+        </div>
+
+        <div>
+          <button class="btn btn--primary" type="submit">Submit application</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+      </ul>
+      <address>Questions? <a href="mailto:ambassadors@mudt.example">ambassadors@mudt.example</a></address>
+      <p>Student project concept for the MUDT ambassador programme. Not an official MUDT website.</p>
+    </div>
+  </footer>
+</body>
+</html>

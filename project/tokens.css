@@ -1,0 +1,63 @@
+/* ==========================================================================
+   tokens.css: the design system of MUDT Student Ambassadors
+   Every colour, size and space used on the site is defined here, ONCE.
+   Other files only use var(--token). Contrast ratios were calculated with the
+   WCAG formula; re-check them with a contrast checker before you submit.
+   ========================================================================== */
+
+:root {
+  /* ---- Colour (inspired by the MUDT palette: deep navy + blue) ---- */
+  --color-text: #1f1b4f;            /* 15.8:1 on bg, 14.4:1 on surface */
+  --color-text-muted: #4a4770;      /* 8.7:1 on bg, 7.9:1 on surface */
+  --color-bg: #ffffff;
+  --color-surface: #f3f4fb;         /* cards, panels, form areas */
+  --color-surface-strong: #e4e5f0;  /* disabled backgrounds */
+  --color-brand: #1f1b4f;           /* header band, hero, footer */
+  --color-on-brand: #ffffff;        /* 15.8:1 on brand */
+  --color-accent: #0b6bcb;          /* white on it 5.3:1; links 5.3:1 on bg */
+  --color-accent-hover: #084f98;    /* white on it 8.1:1 */
+  --color-border: #6b6891;          /* UI borders: 5.2:1 on bg (needs 3:1) */
+  --color-focus: #0b6bcb;           /* focus ring on light areas: 5.3:1 */
+  --color-focus-on-dark: #9cc9ff;   /* focus ring on brand areas: 9.2:1 */
+  --color-error: #b00020;           /* 7.3:1 on bg, 6.7:1 on surface */
+  --color-disabled-text: #5c5980;   /* 5.3:1 on surface-strong */
+
+  /* ---- Typography ---- */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-h1: clamp(2rem, 1.2rem + 3vw, 3.5rem);
+  --text-h2: clamp(1.5rem, 1.1rem + 1.5vw, 2.25rem);
+  --text-h3: 1.25rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --leading-tight: 1.2;
+  --leading-body: 1.6;
+  --measure: 65ch;                  /* readable line length (45-75 characters) */
+
+  /* ---- Spacing scale (only these values for margin, padding, gap) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4rem;
+
+  /* ---- Shape ---- */
+  --radius-s: 0.5rem;
+  --radius-l: 1.5rem;
+  --radius-pill: 62.5rem;
+  --border-width: 0.125rem;
+  --focus-width: 0.1875rem;
+  --focus-offset: 0.1875rem;
+
+  /* ---- Layout ---- */
+  --page-max: 75rem;
+  --sidebar-width: 18rem;
+  --target-size: 2.75rem;           /* minimum size of buttons and inputs (touch target) */
+
+  /* Breakpoints (custom properties cannot be used inside @media, so they are
+     documented here and written out in styles.css):
+       base   : mobile first, one column
+       40rem  : 2 columns (640 px at the default font size)
+       64rem  : 3 columns + sidebar (1024 px at the default font size) */
+}

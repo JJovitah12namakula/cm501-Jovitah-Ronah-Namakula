@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find an ambassador | MUDT Student Ambassadors</title>
+  <meta name="description" content="Browse approved MUDT student ambassadors and filter by study programme, language and interests.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">MUDT <span>Ambassadors</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li><a class="nav-link" href="ambassadors.html" aria-current="page">Ambassadors</a></li>
+          <li><a class="nav-link" href="apply.html">Become an ambassador</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container section">
+      <h1>Find a student ambassador</h1>
+      <p class="prose">Filter by programme, language or interest, then request a conversation with someone who studies what you want to study.</p>
+
+      <div class="with-sidebar">
+        <form class="form card" action="ambassadors.html" method="get" aria-labelledby="filter-title">
+          <h2 id="filter-title">Filter ambassadors</h2>
+
+          <div class="field">
+            <label for="programme">Study programme</label>
+            <select id="programme" name="programme">
+              <option value="">Any programme</option>
+              <option value="meng-dsai">M.Eng. Data Science and Artificial Intelligence</option>
+              <option value="beng-dsai">B.Eng. Data Science and Artificial Intelligence</option>
+              <option value="beng-cyber">B.Eng. Cyber Security</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="language">Language</label>
+            <select id="language" name="language">
+              <option value="">Any language</option>
+              <option value="english">English</option>
+              <option value="german">German</option>
+              <option value="arabic">Arabic</option>
+              <option value="hindi">Hindi</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="interest">Interest or topic</label>
+            <input id="interest" name="interest" type="search" autocomplete="off">
+            <p class="hint">For example: housing, internships, sports.</p>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Show ambassadors</button>
+        </form>
+
+        <section aria-labelledby="results-title">
+          <h2 id="results-title">3 ambassadors</h2>
+          <p class="note">Sample profiles for the draft. The filter is not connected to data yet.</p>
+          <ul class="grid-cards">
+            <li class="ambassador-wrap">
+              <article class="card ambassador">
+                <div class="avatar" aria-hidden="true">AK</div>
+                <div class="ambassador__body">
+                  <h3>Amira K.</h3>
+                  <dl class="meta">
+                    <div><dt>Programme</dt><dd>B.Eng. Data Science and Artificial Intelligence, semester 3</dd></div>
+                    <div><dt>Languages</dt><dd>English, Arabic</dd></div>
+                  </dl>
+                  <ul class="tags" aria-label="Topics Amira can help with">
+                    <li>Housing in Munich</li>
+                    <li>Study workload</li>
+                  </ul>
+                  <a class="btn btn--primary" href="#request">Request a conversation<span class="visually-hidden"> with Amira K.</span></a>
+                </div>
+              </article>
+            </li>
+            <li class="ambassador-wrap">
+              <article class="card ambassador">
+                <div class="avatar" aria-hidden="true">JW</div>
+                <div class="ambassador__body">
+                  <h3>Jonas W.</h3>
+                  <dl class="meta">
+                    <div><dt>Programme</dt><dd>B.Eng. Cyber Security, semester 5</dd></div>
+                    <div><dt>Languages</dt><dd>English, German</dd></div>
+                  </dl>
+                  <ul class="tags" aria-label="Topics Jonas can help with">
+                    <li>Labs and projects</li>
+                    <li>Internships</li>
+                  </ul>
+                  <a class="btn btn--primary" href="#request">Request a conversation<span class="visually-hidden"> with Jonas W.</span></a>
+                </div>
+              </article>
+            </li>
+            <li class="ambassador-wrap">
+              <article class="card ambassador">
+                <div class="avatar" aria-hidden="true">PS</div>
+                <div class="ambassador__body">
+                  <h3>Priya S.</h3>
+                  <dl class="meta">
+                    <div><dt>Programme</dt><dd>M.Eng. Data Science and Artificial Intelligence, semester 2</dd></div>
+                    <div><dt>Languages</dt><dd>English, Hindi</dd></div>
+                  </dl>
+                  <ul class="tags" aria-label="Topics Priya can help with">
+                    <li>Moving to Germany</li>
+                    <li>Student life</li>
+                  </ul>
+                  <a class="btn btn--primary" href="#request">Request a conversation<span class="visually-hidden"> with Priya S.</span></a>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <section id="request" class="section" aria-labelledby="request-title">
+            <h2 id="request-title">Requesting a conversation</h2>
+            <p class="prose">The request form comes in a later phase. For now this section marks where it will go.</p>
+          </section>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+      </ul>
+      <address>Questions? <a href="mailto:ambassadors@mudt.example">ambassadors@mudt.example</a></address>
+      <p>Student project concept for the MUDT ambassador programme. Not an official MUDT website.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies and build output (used from EPA 5 with Astro)
+node_modules/
+dist/
+.astro/
+
+# Logs and secrets
+*.log
+.env
+.env.*

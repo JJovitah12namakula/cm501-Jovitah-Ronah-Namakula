@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style guide | MUDT Student Ambassadors</title>
+  <meta name="description" content="Design system of the MUDT Student Ambassadors site: colours, typography, spacing, components and breakpoints.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">MUDT <span>Ambassadors</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li><a class="nav-link" href="ambassadors.html">Ambassadors</a></li>
+          <li><a class="nav-link" href="apply.html">Become an ambassador</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container section">
+      <h1>Style guide</h1>
+      <p class="prose">The design system of the MUDT Student Ambassadors site. Every value below is a CSS custom property defined once in <code>tokens.css</code> and used everywhere through <code>var(--token)</code>. The look is calm and trustworthy (deep navy, one clear blue) because the site speaks to future students and their families, with friendly, rounded shapes so it feels student-led.</p>
+      <nav aria-label="On this page">
+        <ul>
+          <li><a href="#colours">Colours</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#spacing">Spacing</a></li>
+          <li><a href="#components">Components</a></li>
+          <li><a href="#breakpoints">Breakpoints</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- COLOURS -->
+    <section id="colours" class="section section--surface" aria-labelledby="colours-title">
+      <div class="container">
+        <h2 id="colours-title">Colours</h2>
+        <p class="prose">Five core roles: text, background, surface, brand and accent, plus helper tokens for states. The values are inspired by the MUDT website (navy and blue). The bright blue on the MUDT site gives only 3.2:1 with white text, so the accent here is a darker blue that reaches 5.3:1.</p>
+        <ul class="swatches">
+          <li class="swatch" style="--swatch: var(--color-text)">
+            <div class="swatch__color"></div>
+            <p><strong>Text</strong> <code>--color-text</code></p>
+            <p class="text-small">#1f1b4f. Body text and headings.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-bg)">
+            <div class="swatch__color"></div>
+            <p><strong>Background</strong> <code>--color-bg</code></p>
+            <p class="text-small">#ffffff. Page background.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-surface)">
+            <div class="swatch__color"></div>
+            <p><strong>Surface</strong> <code>--color-surface</code></p>
+            <p class="text-small">#f3f4fb. Cards, panels, alternate sections.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-brand)">
+            <div class="swatch__color"></div>
+            <p><strong>Brand</strong> <code>--color-brand</code></p>
+            <p class="text-small">#1f1b4f. Hero, header band, footer, avatars.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-accent)">
+            <div class="swatch__color"></div>
+            <p><strong>Accent</strong> <code>--color-accent</code></p>
+            <p class="text-small">#0b6bcb. Primary buttons, links, checkbox.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-accent-hover)">
+            <div class="swatch__color"></div>
+            <p><strong>Accent hover</strong> <code>--color-accent-hover</code></p>
+            <p class="text-small">#084f98. Hover state of accent elements.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-text-muted)">
+            <div class="swatch__color"></div>
+            <p><strong>Muted text</strong> <code>--color-text-muted</code></p>
+            <p class="text-small">#4a4770. Hints and labels.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-border)">
+            <div class="swatch__color"></div>
+            <p><strong>Border</strong> <code>--color-border</code></p>
+            <p class="text-small">#6b6891. Input borders, tags.</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-error)">
+            <div class="swatch__color"></div>
+            <p><strong>Error</strong> <code>--color-error</code></p>
+            <p class="text-small">#b00020. Error messages (always with text).</p>
+          </li>
+          <li class="swatch" style="--swatch: var(--color-focus-on-dark)">
+            <div class="swatch__color"></div>
+            <p><strong>Focus on dark</strong> <code>--color-focus-on-dark</code></p>
+            <p class="text-small">#9cc9ff. Focus ring on brand areas. On light areas the ring uses the accent.</p>
+          </li>
+        </ul>
+
+        <h3>Contrast ratios</h3>
+        <p class="prose">Calculated with the WCAG formula. Required: 4.5:1 for normal text, 3:1 for large text and UI parts (borders, focus rings). Re-check each pair in a contrast checker before you submit.</p>
+        <div class="table-wrap" role="region" aria-label="Contrast ratios table" tabindex="0">
+          <table>
+            <caption class="visually-hidden">Contrast ratios of colour pairs</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pair</th>
+                <th scope="col">Ratio</th>
+                <th scope="col">Needed</th>
+                <th scope="col">Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Text on background</td><td>15.8:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Text on surface</td><td>14.4:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Muted text on background</td><td>8.7:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Muted text on surface</td><td>7.9:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>White on brand</td><td>15.8:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>White on accent (button)</td><td>5.3:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>White on accent hover</td><td>8.1:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Accent link on background</td><td>5.3:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Accent link on surface</td><td>4.8:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Error on background</td><td>7.3:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Error on surface</td><td>6.7:1</td><td>4.5:1</td><td>Pass</td></tr>
+              <tr><td>Border on background (UI)</td><td>5.2:1</td><td>3:1</td><td>Pass</td></tr>
+              <tr><td>Border on surface (UI)</td><td>4.8:1</td><td>3:1</td><td>Pass</td></tr>
+              <tr><td>Focus ring on background (UI)</td><td>5.3:1</td><td>3:1</td><td>Pass</td></tr>
+              <tr><td>Focus ring on brand (UI)</td><td>9.2:1</td><td>3:1</td><td>Pass</td></tr>
+              <tr><td>Disabled text on disabled background</td><td>5.3:1</td><td>exempt, kept readable</td><td>Pass</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section id="typography" class="section" aria-labelledby="typography-title">
+      <div class="container">
+        <h2 id="typography-title">Typography</h2>
+        <p class="prose">Font: the system font stack (<code>--font-sans</code>). It loads instantly, needs no external request (better for privacy and speed), and stays crisp on every device. Swap in the MUDT typeface here once you know which one is licensed for the project. Headings use <code>clamp()</code> so they grow smoothly between phone and desktop. Body text uses 1rem with a line height of 1.6, and text blocks are limited to 65 characters (<code>--measure</code>).</p>
+        <div class="table-wrap" role="region" aria-label="Type scale table" tabindex="0">
+          <table>
+            <caption class="visually-hidden">Type scale</caption>
+            <thead>
+              <tr>
+                <th scope="col">Step</th>
+                <th scope="col">Token and value</th>
+                <th scope="col">Sample</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">h1</th>
+                <td><code>--text-h1</code><br>clamp(2rem, 1.2rem + 3vw, 3.5rem)</td>
+                <td><span class="text-h1">Meet an ambassador</span></td>
+              </tr>
+              <tr>
+                <th scope="row">h2</th>
+                <td><code>--text-h2</code><br>clamp(1.5rem, 1.1rem + 1.5vw, 2.25rem)</td>
+                <td><span class="text-h2">How it works</span></td>
+              </tr>
+              <tr>
+                <th scope="row">h3</th>
+                <td><code>--text-h3</code><br>1.25rem</td>
+                <td><span class="text-h3">Housing in Munich</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Body</th>
+                <td><code>--text-body</code><br>1rem</td>
+                <td>Ask about courses, life in Munich and your first semester.</td>
+              </tr>
+              <tr>
+                <th scope="row">Small</th>
+                <td><code>--text-small</code><br>0.875rem</td>
+                <td><span class="text-small">Hints, labels and tags.</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPACING -->
+    <section id="spacing" class="section section--surface" aria-labelledby="spacing-title">
+      <div class="container">
+        <h2 id="spacing-title">Spacing</h2>
+        <p class="prose">A seven-step scale in rem. Only these values are used for margins, paddings and gaps, so the rhythm stays consistent and spacing grows with the user's font size.</p>
+        <div class="table-wrap" role="region" aria-label="Spacing scale table" tabindex="0">
+          <table>
+            <caption class="visually-hidden">Spacing scale</caption>
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th scope="col">Value</th>
+                <th scope="col">Typical use</th>
+                <th scope="col">Visual</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>--space-1</code></td><td>0.25rem</td><td>Tiny gaps, underline offset</td><td><div class="space-bar" style="width: var(--space-1)"></div></td></tr>
+              <tr><td><code>--space-2</code></td><td>0.5rem</td><td>Gap inside a field, tag gap</td><td><div class="space-bar" style="width: var(--space-2)"></div></td></tr>
+              <tr><td><code>--space-3</code></td><td>1rem</td><td>Default gap, page side padding</td><td><div class="space-bar" style="width: var(--space-3)"></div></td></tr>
+              <tr><td><code>--space-4</code></td><td>1.5rem</td><td>Card padding, grid gap</td><td><div class="space-bar" style="width: var(--space-4)"></div></td></tr>
+              <tr><td><code>--space-5</code></td><td>2rem</td><td>Block gaps, footer padding</td><td><div class="space-bar" style="width: var(--space-5)"></div></td></tr>
+              <tr><td><code>--space-6</code></td><td>3rem</td><td>Section padding</td><td><div class="space-bar" style="width: var(--space-6)"></div></td></tr>
+              <tr><td><code>--space-7</code></td><td>4rem</td><td>Large hero padding, avatar size</td><td><div class="space-bar" style="width: var(--space-7)"></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPONENTS -->
+    <section id="components" class="section" aria-labelledby="components-title">
+      <div class="container">
+        <h2 id="components-title">Components</h2>
+        <p class="prose">Four components, each shown with its states. The hover and focus states are forced here with the classes <code>is-hover</code> and <code>is-focus</code> so you can see them without interaction. Real hover and keyboard focus also work on every element.</p>
+
+        <h3>Button</h3>
+        <div class="demo-grid">
+          <div class="demo">
+            <h4>Primary: default, hover, focus, disabled</h4>
+            <div class="btn-row">
+              <button class="btn btn--primary" type="button">Apply now</button>
+              <button class="btn btn--primary is-hover" type="button">Hover</button>
+              <button class="btn btn--primary is-focus" type="button">Focus</button>
+              <button class="btn btn--primary" type="button" disabled>Disabled</button>
+            </div>
+          </div>
+          <div class="demo">
+            <h4>Outline: default, hover, focus, disabled</h4>
+            <div class="btn-row">
+              <button class="btn btn--outline" type="button">Details</button>
+              <button class="btn btn--outline is-hover" type="button">Hover</button>
+              <button class="btn btn--outline is-focus" type="button">Focus</button>
+              <button class="btn btn--outline" type="button" disabled>Disabled</button>
+            </div>
+          </div>
+          <div class="demo demo--dark on-dark">
+            <h4>On brand colour: inverse and outline</h4>
+            <div class="btn-row">
+              <button class="btn btn--inverse" type="button">Meet ambassadors</button>
+              <button class="btn btn--outline-inverse" type="button">Become one</button>
+              <button class="btn btn--inverse is-focus" type="button">Focus</button>
+            </div>
+          </div>
+        </div>
+        <p class="prose">Use a button for an action (submit, filter) and a link styled as a button for navigation to another page. Minimum height is 2.75rem so it is easy to hit by touch.</p>
+
+        <h3>Ambassador card</h3>
+        <p class="prose">The card is a container-query component: it switches from stacked to side by side when its own container is at least 28rem wide, no matter how wide the viewport is.</p>
+        <div class="demo-grid">
+          <div class="demo">
+            <h4>Narrow container (stacked)</h4>
+            <div class="demo-narrow ambassador-wrap">
+              <article class="card ambassador">
+                <div class="avatar" aria-hidden="true">AK</div>
+                <div class="ambassador__body">
+                  <h5 class="text-h3">Amira K.</h5>
+                  <dl class="meta">
+                    <div><dt>Programme</dt><dd>B.Eng. Data Science and AI, semester 3</dd></div>
+                    <div><dt>Languages</dt><dd>English, Arabic</dd></div>
+                  </dl>
+                  <ul class="tags" aria-label="Topics">
+                    <li>Housing in Munich</li>
+                    <li>Study workload</li>
+                  </ul>
+                  <button class="btn btn--outline" type="button">Request a conversation</button>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="demo">
+            <h4>Wide container (side by side)</h4>
+            <div class="ambassador-wrap">
+              <article class="card ambassador">
+                <div class="avatar" aria-hidden="true">JW</div>
+                <div class="ambassador__body">
+                  <h5 class="text-h3">Jonas W.</h5>
+                  <dl class="meta">
+                    <div><dt>Programme</dt><dd>B.Eng. Cyber Security, semester 5</dd></div>
+                    <div><dt>Languages</dt><dd>English, German</dd></div>
+                  </dl>
+                  <ul class="tags" aria-label="Topics">
+                    <li>Labs and projects</li>
+                    <li>Internships</li>
+                  </ul>
+                  <button class="btn btn--outline" type="button">Request a conversation</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <h3>Form field</h3>
+        <div class="demo-grid">
+          <div class="demo">
+            <h4>Default with hint</h4>
+            <div class="field">
+              <label for="sg-email">University email address</label>
+              <input id="sg-email" type="email" autocomplete="email" aria-describedby="sg-email-hint">
+              <p id="sg-email-hint" class="hint">Use your MUDT email.</p>
+            </div>
+          </div>
+          <div class="demo">
+            <h4>Focus</h4>
+            <div class="field">
+              <label for="sg-focus">Full name</label>
+              <input id="sg-focus" class="is-focus" type="text" autocomplete="name">
+            </div>
+          </div>
+          <div class="demo">
+            <h4>Error</h4>
+            <div class="field field--error">
+              <label for="sg-error">University email address</label>
+              <input id="sg-error" type="email" value="amira@example" aria-invalid="true" aria-describedby="sg-error-msg">
+              <p id="sg-error-msg" class="error-message">Error: enter a complete email address, for example name@mudt.example.</p>
+            </div>
+          </div>
+          <div class="demo">
+            <h4>Disabled</h4>
+            <div class="field">
+              <label for="sg-disabled">Programme</label>
+              <input id="sg-disabled" type="text" value="Set by your administrator" disabled>
+            </div>
+          </div>
+        </div>
+        <p class="prose">Every field has a visible label tied to the input. Errors are shown as text that starts with the word "Error", and the field gets <code>aria-invalid</code>. Colour is never the only signal.</p>
+
+        <h3>Navigation link</h3>
+        <div class="demo">
+          <h4>Default, hover, current page, focus</h4>
+          <ul class="btn-row plain-list">
+            <li><span class="nav-link">Default</span></li>
+            <li><span class="nav-link is-hover">Hover</span></li>
+            <li><span class="nav-link is-current">Current page</span></li>
+            <li><span class="nav-link is-focus">Focus</span></li>
+          </ul>
+          <p class="hint">On real pages the current link carries <code>aria-current="page"</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BREAKPOINTS -->
+    <section id="breakpoints" class="section section--surface" aria-labelledby="breakpoints-title">
+      <div class="container">
+        <h2 id="breakpoints-title">Breakpoints</h2>
+        <p class="prose">The site is mobile first. The base styles are the phone layout and media queries add columns as space allows. Breakpoints are written in rem so they follow the user's font size and zoom level, which also helps at 400% zoom.</p>
+        <div class="table-wrap" role="region" aria-label="Breakpoints table" tabindex="0">
+          <table>
+            <caption class="visually-hidden">Breakpoints and what changes at each</caption>
+            <thead>
+              <tr>
+                <th scope="col">Breakpoint</th>
+                <th scope="col">What changes</th>
+                <th scope="col">Why here</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Base (mobile first)</th>
+                <td>One column. Navigation wraps. Cards stack.</td>
+                <td>Works from 320 px wide with no horizontal scrolling.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>min-width: 40rem</code></th>
+                <td>Card grids go to two columns. Hero gets more padding.</td>
+                <td>Two cards of about 18rem fit side by side without squeezing the text.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>min-width: 64rem</code></th>
+                <td>Three-column card grid. The ambassadors page gets a filter sidebar.</td>
+                <td>Enough width for a sidebar and still readable cards.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>@container (min-width: 28rem)</code></th>
+                <td>Ambassador card: avatar moves beside the text.</td>
+                <td>The card decides by its own width, so it works in any layout.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+      </ul>
+      <address>Questions? <a href="mailto:ambassadors@mudt.example">ambassadors@mudt.example</a></address>
+      <p>Student project concept for the MUDT ambassador programme. Not an official MUDT website.</p>
+    </div>
+  </footer>
+</body>
+</html>
